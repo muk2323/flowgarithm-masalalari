@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="13"/>
+        <attribute name="authors" value="IT Park Bagat 10"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-01 01:54:35 "/>
+        <attribute name="created" value="SVQgUGFyayBCYWdhdCAxMDtERVNLVE9QLVFHMEJCRTA7MjAyNi0xMi0wMTsiMDE6NDE6MjAgIjszNDM2"/>
+        <attribute name="edited" value="SVQgUGFyayBCYWdhdCAxMDtERVNLVE9QLVFHMEJCRTA7MjAyNi0xMi0wMTsiMDE6NTQ6MzUgIjsxOzM1NTQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="r1, r2, s1, s2, s3" type="Integer" array="False" size=""/>
+            <input variable="r1"/>
+            <input variable="r2"/>
+            <assign variable="s1" expression="3.14*r1*r1"/>
+            <output expression="s1" newline="True"/>
+            <assign variable="s2" expression="3.14*r2*r2"/>
+            <output expression="s2" newline="True"/>
+            <assign variable="s3" expression="s1-s2"/>
+            <output expression="s3" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

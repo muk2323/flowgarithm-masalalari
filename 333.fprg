@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="333"/>
+        <attribute name="authors" value="IT Park Bagat 10"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-28 01:37:32 "/>
+        <attribute name="created" value="SVQgUGFyayBCYWdhdCAxMDtERVNLVE9QLVFHMEJCRTA7MjAyNi0xMS0yODsiMDE6MjU6MzAgIjszNDQ3"/>
+        <attribute name="edited" value="SVQgUGFyayBCYWdhdCAxMDtERVNLVE9QLVFHMEJCRTA7MjAyNi0xMS0yODsiMDE6Mzc6MzIgIjsxOzM1NjA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="L, P, D" type="Integer" array="False" size=""/>
+            <input variable="L"/>
+            <input variable="P"/>
+            <input variable="d"/>
+            <assign variable="L" expression="P*D"/>
+        </body>
+    </function>
+</flowgorithm>
